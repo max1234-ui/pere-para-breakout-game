@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cqk7wtohgosyg"]
+
+[ext_resource type="Texture2D" uid="uid://c8gkxtu3jtqbp" path="res://dirt.png" id="1_awxk8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oewj3"]
+
+[node name="Node2D" type="Node2D" unique_id=252665161]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1301422210 groups=["bricks"]]
+scale = Vector2(2.1200006, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=63772208]
+shape = SubResource("RectangleShape2D_oewj3")
+
+[node name="Icon" type="Sprite2D" parent="StaticBody2D" unique_id=1160468368]
+texture_filter = 1
+position = Vector2(2.9802322e-07, 2.3841858e-07)
+scale = Vector2(0.4, 0.40000004)
+texture = ExtResource("1_awxk8")
